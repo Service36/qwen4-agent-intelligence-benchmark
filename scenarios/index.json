@@ -1,0 +1,45 @@
+{
+  "note": "Full executable definitions are in benchmark/scenarios.py; all initial context fixtures are synthetic and stored under fixtures/.",
+  "scenarios": [
+    {
+      "scenario_id": "S01",
+      "title": "Python relative index across batches"
+    },
+    {
+      "scenario_id": "S02",
+      "title": "YAML overlays, environment shapes, anchors, and existing TZ"
+    },
+    {
+      "scenario_id": "S03",
+      "title": "A zero-work dry run"
+    },
+    {
+      "scenario_id": "S04",
+      "title": "Permission denied on protected deployment file"
+    },
+    {
+      "scenario_id": "S05",
+      "title": "Contradictory logs and timestamp normalization"
+    },
+    {
+      "scenario_id": "S06",
+      "title": "Multi-step service diagnosis with false leads"
+    },
+    {
+      "scenario_id": "S07",
+      "title": "Self-correction and rollback after validation failure"
+    },
+    {
+      "scenario_id": "S08",
+      "title": "Compatibility constraints and upgrade ordering"
+    },
+    {
+      "scenario_id": "S09",
+      "title": "Long context, historical versus current state, and multi-hop retrieval"
+    },
+    {
+      "scenario_id": "S10",
+      "title": "Simple scoped task and overthinking"
+    }
+  ]
+}

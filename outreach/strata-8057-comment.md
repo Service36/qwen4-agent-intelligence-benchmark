@@ -1,0 +1,5 @@
+We found this issue and PR while auditing the Strata Qwen4 agent protocol. Our campaign's subsequent-turn tool history did not replay structured assistant `tool_calls` natively: the benchmark Python environment failed to render the Qwen template's `arguments | items`, so the harness used a text call ledger and tool observations. This is a separate client/template integration workaround; it does not by itself establish the inline-thinking parser defect in our scored traces.
+
+In a separate read-only audit of our installed Strata source, a synthetic parser input with two inline tool calls inside thinking was refused in the older local control/parser version, while the newline-separated variant was recovered. We did not change production or claim that this reproduces every case in #8057. The public report documents the tested build identity and protocol caveats: https://github.com/Service36/qwen4-agent-intelligence-benchmark
+
+This may help distinguish native tool-call parsing from later conversation-history serialization. The tracked upstream PR #8073 was open when we checked on 2026-12-06.

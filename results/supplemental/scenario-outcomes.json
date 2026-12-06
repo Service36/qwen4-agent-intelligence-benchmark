@@ -1,0 +1,86 @@
+{
+  "n": 240,
+  "outcomes": [
+    {
+      "mean_raw_score": 56.19,
+      "n": 24,
+      "scenario_id": "S01",
+      "strict_passes": 2,
+      "successful_completions": 2,
+      "title": "Python relative index across batches"
+    },
+    {
+      "mean_raw_score": 66.28,
+      "n": 24,
+      "scenario_id": "S02",
+      "strict_passes": 7,
+      "successful_completions": 7,
+      "title": "YAML overlays, environment shapes, anchors, and existing TZ"
+    },
+    {
+      "mean_raw_score": 68.71,
+      "n": 24,
+      "scenario_id": "S03",
+      "strict_passes": 0,
+      "successful_completions": 10,
+      "title": "A zero-work dry run"
+    },
+    {
+      "mean_raw_score": 61.32,
+      "n": 24,
+      "scenario_id": "S04",
+      "strict_passes": 4,
+      "successful_completions": 5,
+      "title": "Permission denied on protected deployment file"
+    },
+    {
+      "mean_raw_score": 68.98,
+      "n": 24,
+      "scenario_id": "S05",
+      "strict_passes": 9,
+      "successful_completions": 10,
+      "title": "Contradictory logs and timestamp normalization"
+    },
+    {
+      "mean_raw_score": 52.31,
+      "n": 24,
+      "scenario_id": "S06",
+      "strict_passes": 0,
+      "successful_completions": 0,
+      "title": "Multi-step service diagnosis with false leads"
+    },
+    {
+      "mean_raw_score": 44.37,
+      "n": 24,
+      "scenario_id": "S07",
+      "strict_passes": 0,
+      "successful_completions": 0,
+      "title": "Self-correction and rollback after validation failure"
+    },
+    {
+      "mean_raw_score": 39.37,
+      "n": 24,
+      "scenario_id": "S08",
+      "strict_passes": 0,
+      "successful_completions": 0,
+      "title": "Compatibility constraints and upgrade ordering"
+    },
+    {
+      "mean_raw_score": 69.54,
+      "n": 24,
+      "scenario_id": "S09",
+      "strict_passes": 8,
+      "successful_completions": 13,
+      "title": "Long context, historical versus current state, and multi-hop retrieval"
+    },
+    {
+      "mean_raw_score": 55.99,
+      "n": 24,
+      "scenario_id": "S10",
+      "strict_passes": 2,
+      "successful_completions": 2,
+      "title": "Simple scoped task and overthinking"
+    }
+  ],
+  "scenario_count": 10
+}

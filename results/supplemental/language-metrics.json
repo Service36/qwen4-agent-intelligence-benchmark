@@ -1,0 +1,630 @@
+{
+  "analysis_type": "Unicode and lexicon heuristics; flags are not ground-truth labels; fragments omitted for privacy",
+  "groups": [
+    {
+      "answers_with_any_final_flag": 5,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 1.5026,
+          "anomaly_fragments": 8,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 5324,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 5,
+          "repeated_phrase_flags": 8,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 10.9495,
+          "anomaly_fragments": 70,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 6393,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 10,
+          "repeated_phrase_flags": 70,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 1342,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 8000,
+      "effort": "low",
+      "final_answer_flag_rate": 0.25,
+      "kv": "int8",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 5,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 1.4377,
+          "anomaly_fragments": 9,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 6260,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 5,
+          "repeated_phrase_flags": 9,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 15.2226,
+          "anomaly_fragments": 120,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 7883,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 8,
+          "repeated_phrase_flags": 120,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 1928,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 30000,
+      "effort": "low",
+      "final_answer_flag_rate": 0.25,
+      "kv": "int8",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 3,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 1.6351,
+          "anomaly_fragments": 7,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 4281,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 3,
+          "repeated_phrase_flags": 7,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 18.3465,
+          "anomaly_fragments": 156,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 8503,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 11,
+          "repeated_phrase_flags": 156,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 3296,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 60000,
+      "effort": "low",
+      "final_answer_flag_rate": 0.15,
+      "kv": "int8",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 0,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 2968,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 14.755,
+          "anomaly_fragments": 265,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 17960,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 16,
+          "repeated_phrase_flags": 265,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 860,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 8000,
+      "effort": "high",
+      "final_answer_flag_rate": 0.0,
+      "kv": "int8",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 0,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 3291,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 17.788,
+          "anomaly_fragments": 363,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 20407,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 14,
+          "repeated_phrase_flags": 363,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 1008,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 30000,
+      "effort": "high",
+      "final_answer_flag_rate": 0.0,
+      "kv": "int8",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 0,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 2865,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 13.9228,
+          "anomaly_fragments": 171,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 12282,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 11,
+          "repeated_phrase_flags": 171,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 737,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 60000,
+      "effort": "high",
+      "final_answer_flag_rate": 0.0,
+      "kv": "int8",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 2,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 1.443,
+          "anomaly_fragments": 7,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 4851,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 2,
+          "repeated_phrase_flags": 7,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 9.2235,
+          "anomaly_fragments": 55,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 5963,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 7,
+          "repeated_phrase_flags": 55,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 1563,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 8000,
+      "effort": "low",
+      "final_answer_flag_rate": 0.1,
+      "kv": "q4_0",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 2,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 0.7916,
+          "anomaly_fragments": 4,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 5053,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 2,
+          "repeated_phrase_flags": 4,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 22.738,
+          "anomaly_fragments": 192,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 8444,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 9,
+          "repeated_phrase_flags": 192,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 2101,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 30000,
+      "effort": "low",
+      "final_answer_flag_rate": 0.1,
+      "kv": "q4_0",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 3,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 1.7878,
+          "anomaly_fragments": 9,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 5034,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 3,
+          "repeated_phrase_flags": 9,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 6.6778,
+          "anomaly_fragments": 28,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 4193,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 8,
+          "repeated_phrase_flags": 28,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 1467,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 60000,
+      "effort": "low",
+      "final_answer_flag_rate": 0.15,
+      "kv": "q4_0",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 0,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 3207,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 14.5192,
+          "anomaly_fragments": 167,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 11502,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 13,
+          "repeated_phrase_flags": 167,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 776,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 8000,
+      "effort": "high",
+      "final_answer_flag_rate": 0.0,
+      "kv": "q4_0",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 0,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 2640,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 14.5058,
+          "anomaly_fragments": 194,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 13374,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 15,
+          "repeated_phrase_flags": 194,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 1502,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 30000,
+      "effort": "high",
+      "final_answer_flag_rate": 0.0,
+      "kv": "q4_0",
+      "n": 20
+    },
+    {
+      "answers_with_any_final_flag": 2,
+      "channels": {
+        "final_user_answer": {
+          "anomalies_per_1000_tokens": 0.5156,
+          "anomaly_fragments": 2,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 3879,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 2,
+          "repeated_phrase_flags": 2,
+          "sentence_switch_flags": 0
+        },
+        "reasoning_content": {
+          "anomalies_per_1000_tokens": 15.4054,
+          "anomaly_fragments": 239,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 15514,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 13,
+          "repeated_phrase_flags": 239,
+          "sentence_switch_flags": 0
+        },
+        "tool_arguments": {
+          "anomalies_per_1000_tokens": 0.0,
+          "anomaly_fragments": 0,
+          "damaged_word_flags": 0,
+          "foreign_word_flags": 0,
+          "han_characters": 0,
+          "heuristic_only": true,
+          "mixed_script_word_flags": 0,
+          "output_tokens_denominator": 864,
+          "possible_absurd_construction_flags": 0,
+          "records_with_any_flag": 0,
+          "repeated_phrase_flags": 0,
+          "sentence_switch_flags": 0
+        }
+      },
+      "context_tokens": 60000,
+      "effort": "high",
+      "final_answer_flag_rate": 0.1,
+      "kv": "q4_0",
+      "n": 20
+    }
+  ],
+  "n": 240
+}

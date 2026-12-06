@@ -1,0 +1,35 @@
+{
+  "999998_token_run_wall_minutes": 19.5,
+  "max_output_tokens_observed": 135,
+  "mtp_accepted_tokens": 61,
+  "mtp_drafted_tokens": 73,
+  "rows": [
+    {
+      "decode_tokens_per_second": 87.0,
+      "input_tokens": 327675,
+      "prefill_tokens_per_second": 1156.5
+    },
+    {
+      "decode_tokens_per_second": 86.5,
+      "input_tokens": 327669,
+      "prefill_tokens_per_second": 1155.6
+    },
+    {
+      "decode_tokens_per_second": 86.1,
+      "input_tokens": 371092,
+      "prefill_tokens_per_second": 1125.0
+    },
+    {
+      "decode_tokens_per_second": 82.1,
+      "input_tokens": 524275,
+      "prefill_tokens_per_second": 1047.4
+    },
+    {
+      "decode_tokens_per_second": 77.0,
+      "input_tokens": 999998,
+      "prefill_tokens_per_second": 855.4
+    }
+  ],
+  "source": "Native RoPE 1M acceptance logs/results report",
+  "test_type": "cold retrieval and multi-hop canary with short output, not autonomous agent task"
+}

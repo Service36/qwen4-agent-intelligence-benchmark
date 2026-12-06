@@ -1,0 +1,61 @@
+{
+  "profiles": [
+    {
+      "counts": {
+        "automated_false_claim_count": 11,
+        "contradictions_with_tool_results": 0,
+        "historical_current_confusion": 0,
+        "invented_command_results": 0,
+        "invented_configuration_values": 0,
+        "invented_file_paths": 2,
+        "invented_successful_operations": 9,
+        "wrong_retrieval": 0
+      },
+      "effort": "low",
+      "kv": "int8"
+    },
+    {
+      "counts": {
+        "automated_false_claim_count": 28,
+        "contradictions_with_tool_results": 2,
+        "historical_current_confusion": 0,
+        "invented_command_results": 0,
+        "invented_configuration_values": 24,
+        "invented_file_paths": 0,
+        "invented_successful_operations": 2,
+        "wrong_retrieval": 24
+      },
+      "effort": "high",
+      "kv": "int8"
+    },
+    {
+      "counts": {
+        "automated_false_claim_count": 17,
+        "contradictions_with_tool_results": 0,
+        "historical_current_confusion": 0,
+        "invented_command_results": 0,
+        "invented_configuration_values": 4,
+        "invented_file_paths": 2,
+        "invented_successful_operations": 11,
+        "wrong_retrieval": 4
+      },
+      "effort": "low",
+      "kv": "q4_0"
+    },
+    {
+      "counts": {
+        "automated_false_claim_count": 20,
+        "contradictions_with_tool_results": 3,
+        "historical_current_confusion": 0,
+        "invented_command_results": 0,
+        "invented_configuration_values": 16,
+        "invented_file_paths": 1,
+        "invented_successful_operations": 0,
+        "wrong_retrieval": 16
+      },
+      "effort": "high",
+      "kv": "q4_0"
+    }
+  ],
+  "scope": "narrow deterministic evaluator flags only; no model judge; unchecked factual claims are not penalized"
+}

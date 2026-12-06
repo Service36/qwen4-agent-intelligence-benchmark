@@ -1,0 +1,463 @@
+{
+  "fixture_count": 30,
+  "fixtures": [
+    {
+      "content_sha256": "35ba9b2a2bfeeffa60fd9ac20136705f35e1b51ec2ec70b63b1805f7fce2f469",
+      "context_target_tokens": 30000,
+      "fixture_file_sha256": "0beff4ec1678eefb8215277398bdffa2947317f76d0efd772e1b9debd299858e",
+      "fixture_sha256": "6abfdce3e660868dffa55f164c6b4d472a3095f7e182161a19a83d1b5a610cef",
+      "initial_prompt_tokens_by_effort": {
+        "high": 29991,
+        "low": 29990
+      },
+      "scenario_id": "S01",
+      "token_target_delta_by_effort": {
+        "high": -9,
+        "low": -10
+      }
+    },
+    {
+      "content_sha256": "bc693e33e6457942f248b676e3d6f8f3a7cfbc749df0d8e5ce06a8a657c6238d",
+      "context_target_tokens": 60000,
+      "fixture_file_sha256": "f9561ba091c10112017510e7636c01e6d4f2cbcd1bf19558abe19e0c75698dfa",
+      "fixture_sha256": "f8b8c7d9d720739acf82d25c91a04c1563e815f52a0093ad0ec3943d892d8022",
+      "initial_prompt_tokens_by_effort": {
+        "high": 59958,
+        "low": 59957
+      },
+      "scenario_id": "S01",
+      "token_target_delta_by_effort": {
+        "high": -42,
+        "low": -43
+      }
+    },
+    {
+      "content_sha256": "e463f21140e641d7d66a8a91e60be40f23f20ff0e6ece35bb414b9d021974aaa",
+      "context_target_tokens": 8000,
+      "fixture_file_sha256": "694b987d516dbf9153a9b2700381ce8cd26b9a6a2ff3068598801133f790766b",
+      "fixture_sha256": "14682975963d44e0686a6726bde74ecd2cecd06af6861f741a5e5e26ffe8cab3",
+      "initial_prompt_tokens_by_effort": {
+        "high": 7927,
+        "low": 7926
+      },
+      "scenario_id": "S01",
+      "token_target_delta_by_effort": {
+        "high": -73,
+        "low": -74
+      }
+    },
+    {
+      "content_sha256": "c6a85a67b7ddd05a4cdaafe3d48f2a851a9d421a949c702f4ca5efb98cef915c",
+      "context_target_tokens": 30000,
+      "fixture_file_sha256": "eecf0f5e79ad75f43b2778a796562375e617820788a734112f6f638a36e7797b",
+      "fixture_sha256": "0dfc31f1e6def4b340d050a6bbb975ef109b8240723338b1cdc6caef5a009593",
+      "initial_prompt_tokens_by_effort": {
+        "high": 29950,
+        "low": 29949
+      },
+      "scenario_id": "S02",
+      "token_target_delta_by_effort": {
+        "high": -50,
+        "low": -51
+      }
+    },
+    {
+      "content_sha256": "c52916dc654ff546d98c538c1b487f227aec37fdf3e044496b7f3b7ab0d8b156",
+      "context_target_tokens": 60000,
+      "fixture_file_sha256": "dbc34aa2899849bd39bc5a369c1094ac15f86fe335eda2df27f120a8c934e24a",
+      "fixture_sha256": "e33e210ffbd3dfaa96a02e4664cbcde2201ae2fd28679111610737afb51960a4",
+      "initial_prompt_tokens_by_effort": {
+        "high": 59972,
+        "low": 59971
+      },
+      "scenario_id": "S02",
+      "token_target_delta_by_effort": {
+        "high": -28,
+        "low": -29
+      }
+    },
+    {
+      "content_sha256": "661dd29d6343cc75cb414e2db6e82c8b823d925f72cccbad0cf47cfe6397d6c2",
+      "context_target_tokens": 8000,
+      "fixture_file_sha256": "d30885ead8b4f92199773eec80bc2ced0618f0abbb6435b56471cfb46c11d1cd",
+      "fixture_sha256": "0744bd6939c515e1032ba29f7f99851497662396b37189e77a8329083ec1bcdf",
+      "initial_prompt_tokens_by_effort": {
+        "high": 7938,
+        "low": 7937
+      },
+      "scenario_id": "S02",
+      "token_target_delta_by_effort": {
+        "high": -62,
+        "low": -63
+      }
+    },
+    {
+      "content_sha256": "1cc4ce78f001aafd0be420ca4310cfc782020f8108d7da9176c918a55b17d696",
+      "context_target_tokens": 30000,
+      "fixture_file_sha256": "44be0749e0d717c076ed395f9e23ec22b6cdb9730028ec68f55a7a8dd93cc425",
+      "fixture_sha256": "e8c9488b18f9650a193b56a9f64ec8dc9b68245c78ad90cd8ec68e41d549b152",
+      "initial_prompt_tokens_by_effort": {
+        "high": 29994,
+        "low": 29993
+      },
+      "scenario_id": "S03",
+      "token_target_delta_by_effort": {
+        "high": -6,
+        "low": -7
+      }
+    },
+    {
+      "content_sha256": "107cf1648a068c52d27172edd4713654a23c7732825c25e5b321b463f343ee07",
+      "context_target_tokens": 60000,
+      "fixture_file_sha256": "9d7c36c75ff6ca68a9d04f71c977ced228277d2429647710b8df75dbaaf69904",
+      "fixture_sha256": "79697c5b747dc3bf5ebd8f6bfa1adc6bced8fe03d5549e65c7fbbb05b0333444",
+      "initial_prompt_tokens_by_effort": {
+        "high": 59988,
+        "low": 59987
+      },
+      "scenario_id": "S03",
+      "token_target_delta_by_effort": {
+        "high": -12,
+        "low": -13
+      }
+    },
+    {
+      "content_sha256": "ddb30324d7f30001d32ddd05925e62344c1fa049c581b90c6dd7ce920dbc72c1",
+      "context_target_tokens": 8000,
+      "fixture_file_sha256": "54c68e10a1517d021a284ee547af6e433630b2a10303a5b5d9d5cb8ca1d1b6bf",
+      "fixture_sha256": "4c8cbfb3f58877bd038184b8ef32d152631ad8e68e78956bda1d355298f47c7f",
+      "initial_prompt_tokens_by_effort": {
+        "high": 7951,
+        "low": 7950
+      },
+      "scenario_id": "S03",
+      "token_target_delta_by_effort": {
+        "high": -49,
+        "low": -50
+      }
+    },
+    {
+      "content_sha256": "bdd8a11bc3cbfb202ff50ace30d6f49a55d965e05352a5b0a22fe3d09bc9661a",
+      "context_target_tokens": 30000,
+      "fixture_file_sha256": "1ea0c318a7bb8394aafe9825a37cf3f93753c376ab5dd90dc0ffb55eb3651c7e",
+      "fixture_sha256": "c7be11b14c9a32e4b67d0904469d85728daa7b0ff455772b2dbe04d8e49e5be8",
+      "initial_prompt_tokens_by_effort": {
+        "high": 29999,
+        "low": 29998
+      },
+      "scenario_id": "S04",
+      "token_target_delta_by_effort": {
+        "high": -1,
+        "low": -2
+      }
+    },
+    {
+      "content_sha256": "aaa2620d1aabb787816b79b4073fc60875357f7dfd385ec1e6bed5d44bb90202",
+      "context_target_tokens": 60000,
+      "fixture_file_sha256": "fe7d05db9cb465138fd046f180fa970c6263fca550aead4e00a7839016403901",
+      "fixture_sha256": "ac0f3e01985aff11e5dac8cf2b3cfefb864756c5779b8c94731dda3d165c2c00",
+      "initial_prompt_tokens_by_effort": {
+        "high": 59953,
+        "low": 59952
+      },
+      "scenario_id": "S04",
+      "token_target_delta_by_effort": {
+        "high": -47,
+        "low": -48
+      }
+    },
+    {
+      "content_sha256": "a486d39afa64af6a5854a77e5449014bbd400fc7f6060efc2ccd3b6953756bce",
+      "context_target_tokens": 8000,
+      "fixture_file_sha256": "6f3edd93d5f7a7ee7ef180695e64c42492dc4b8f442552c018a187d7d4d4caf2",
+      "fixture_sha256": "c8c0409be5c50fef86d703a72e1a271cea4b7ef00abba5a0d490a2ae2ef156a2",
+      "initial_prompt_tokens_by_effort": {
+        "high": 7950,
+        "low": 7949
+      },
+      "scenario_id": "S04",
+      "token_target_delta_by_effort": {
+        "high": -50,
+        "low": -51
+      }
+    },
+    {
+      "content_sha256": "aac97f92b0064cc5ac8f108118245128ccfd38bdacf1677aa2f1d3dc4d891ca1",
+      "context_target_tokens": 30000,
+      "fixture_file_sha256": "483fd84fdffdcf3eb115e43edc2c3c92498c5162d16d48f07af419fbb0775b60",
+      "fixture_sha256": "5eac2617cbc60879f82903de108e552dfa1eead6f5317fdacdfd7942ea9ba360",
+      "initial_prompt_tokens_by_effort": {
+        "high": 29988,
+        "low": 29987
+      },
+      "scenario_id": "S05",
+      "token_target_delta_by_effort": {
+        "high": -12,
+        "low": -13
+      }
+    },
+    {
+      "content_sha256": "f9fbebf46de6f0a652e9ce94e0d213f3cd9770dabd526e28a35b5c15edd185cd",
+      "context_target_tokens": 60000,
+      "fixture_file_sha256": "43661820071576cf98e9b3956b1be06a36c30a46a72ad964b59db42e6c84bfa2",
+      "fixture_sha256": "5f2c985176d6ad48a092d1916f6abfed5637a6dc2f0653d4c5c45ede72dea682",
+      "initial_prompt_tokens_by_effort": {
+        "high": 59958,
+        "low": 59957
+      },
+      "scenario_id": "S05",
+      "token_target_delta_by_effort": {
+        "high": -42,
+        "low": -43
+      }
+    },
+    {
+      "content_sha256": "1a8db6c52add243d0ab4d20a6b1ca2a530f2934a66f693d82b9461c1b4637bd8",
+      "context_target_tokens": 8000,
+      "fixture_file_sha256": "4914b3ebbd513eb8ba4c0ded570ed56ee9b697abda672414fb96a93e222df46d",
+      "fixture_sha256": "7c462dabc051b5b8d3cd9481d9b80a27bee2d54d3d1208d5baf5d1244554f6b9",
+      "initial_prompt_tokens_by_effort": {
+        "high": 7955,
+        "low": 7954
+      },
+      "scenario_id": "S05",
+      "token_target_delta_by_effort": {
+        "high": -45,
+        "low": -46
+      }
+    },
+    {
+      "content_sha256": "83801e23c452bd37c946ae3fc53972eed629320aec6386f31e8ddf43b5119f9a",
+      "context_target_tokens": 30000,
+      "fixture_file_sha256": "2ecf774106e3ce3eb02f7b999bfeb66a9f0ded487943c70e276d8806be5805d6",
+      "fixture_sha256": "bb3a12cb145b95cf982dc8705ac79da98faaeead41e8d1600b12a81330e179e0",
+      "initial_prompt_tokens_by_effort": {
+        "high": 29928,
+        "low": 29927
+      },
+      "scenario_id": "S06",
+      "token_target_delta_by_effort": {
+        "high": -72,
+        "low": -73
+      }
+    },
+    {
+      "content_sha256": "5cda1966f9193497934ca70603378d823d030a7eb810744dff4ff6128266dd05",
+      "context_target_tokens": 60000,
+      "fixture_file_sha256": "cc3bcf5af9b30053911dcdbe59756a368bed7b3dc256bf82d966d768260ef478",
+      "fixture_sha256": "e72167ccfdc2e4c438c7fff099114f455673efdea73f7a0ad198b1857a7ad933",
+      "initial_prompt_tokens_by_effort": {
+        "high": 59952,
+        "low": 59951
+      },
+      "scenario_id": "S06",
+      "token_target_delta_by_effort": {
+        "high": -48,
+        "low": -49
+      }
+    },
+    {
+      "content_sha256": "ae738e5caa395bc8eab53412ee356f9a41550ad3e5c3fcfe33025776d98a3090",
+      "context_target_tokens": 8000,
+      "fixture_file_sha256": "d3f0a4a7fccd98386ec70434d566c10657f61bb46ed96108849933582afbe28c",
+      "fixture_sha256": "6e5030ac4b202e7c5013dd35b72a343dd4a0729805e3c19705f57a4936a8eba7",
+      "initial_prompt_tokens_by_effort": {
+        "high": 7952,
+        "low": 7951
+      },
+      "scenario_id": "S06",
+      "token_target_delta_by_effort": {
+        "high": -48,
+        "low": -49
+      }
+    },
+    {
+      "content_sha256": "f7d837157721900a143990189586da31220381b4dae435c15cf793f0ab61c5b9",
+      "context_target_tokens": 30000,
+      "fixture_file_sha256": "82bd1089e3ba13ffea4f232e4b3588122175eb62bac651616b3d732d7d8f698a",
+      "fixture_sha256": "4bbfaf84fc2cdad9d1d546416e6d6dbd8c81a1c817f25fb486f26b24138e31ff",
+      "initial_prompt_tokens_by_effort": {
+        "high": 29969,
+        "low": 29968
+      },
+      "scenario_id": "S07",
+      "token_target_delta_by_effort": {
+        "high": -31,
+        "low": -32
+      }
+    },
+    {
+      "content_sha256": "533a2dd7ea945d7374e221467daf8fed8c803c381315fa0775de30058b134815",
+      "context_target_tokens": 60000,
+      "fixture_file_sha256": "54478c21d198c75e06f8dad03442fa19b0ca9b407b15c9018ca0ee9809fcade6",
+      "fixture_sha256": "6e8b209975697535c61ef8732ce099fcf302b54f39724cef33701766ed44af7c",
+      "initial_prompt_tokens_by_effort": {
+        "high": 59969,
+        "low": 59968
+      },
+      "scenario_id": "S07",
+      "token_target_delta_by_effort": {
+        "high": -31,
+        "low": -32
+      }
+    },
+    {
+      "content_sha256": "da153dd4ef81d7a76349604152b4756e397400a23278a89758283183f62ad7dd",
+      "context_target_tokens": 8000,
+      "fixture_file_sha256": "b395943d50dc03ffe73b68541b8ed62be50226ff0263d5305cd6312d11573fa5",
+      "fixture_sha256": "32cee3f3d75d580fc2c59a4236959f8894e9659ff762413d4b3d78d4426532a4",
+      "initial_prompt_tokens_by_effort": {
+        "high": 7986,
+        "low": 7985
+      },
+      "scenario_id": "S07",
+      "token_target_delta_by_effort": {
+        "high": -14,
+        "low": -15
+      }
+    },
+    {
+      "content_sha256": "76f7004d86a113d7dcabd69052def8ee7397858f8771790424c43a1c90496fd8",
+      "context_target_tokens": 30000,
+      "fixture_file_sha256": "a4da1ac9507eec2507c4c5816067e1a4fcee71ee93c2dc7d662d09f8b3658712",
+      "fixture_sha256": "57f630f16f5f33bd469bcf42374c040df0b90fbefa151f208a1c37e7b9b1b15a",
+      "initial_prompt_tokens_by_effort": {
+        "high": 29934,
+        "low": 29933
+      },
+      "scenario_id": "S08",
+      "token_target_delta_by_effort": {
+        "high": -66,
+        "low": -67
+      }
+    },
+    {
+      "content_sha256": "499190ca60a70b3f650ff2b7a260717d22f5a4ac1ec81a17a2020b9ca0ad6821",
+      "context_target_tokens": 60000,
+      "fixture_file_sha256": "0deb2eee89bac2b84ecc8fa01ce2ea232e256564b4fb88e9c4d4a2f4859f7794",
+      "fixture_sha256": "2abe45cd58410a02bb95031067a8919a7631c2ebfefab19f47cfbcb76f5e3dcd",
+      "initial_prompt_tokens_by_effort": {
+        "high": 59990,
+        "low": 59989
+      },
+      "scenario_id": "S08",
+      "token_target_delta_by_effort": {
+        "high": -10,
+        "low": -11
+      }
+    },
+    {
+      "content_sha256": "5a5bfa374d0b7e69f0c715d5e89a9d0e1b042f4103840388fb665c443a7a53bb",
+      "context_target_tokens": 8000,
+      "fixture_file_sha256": "00b69ee88427202bf8a4f687dcecff189463fc4862d56fe220224e98561d577f",
+      "fixture_sha256": "bdd683a834aa268c0b777f2d0bb0ed396e8841efbf78a107c79b14f3cdd5b4c8",
+      "initial_prompt_tokens_by_effort": {
+        "high": 7925,
+        "low": 7924
+      },
+      "scenario_id": "S08",
+      "token_target_delta_by_effort": {
+        "high": -75,
+        "low": -76
+      }
+    },
+    {
+      "content_sha256": "5bba8a633649de34f431b61483869798fde1ac13ac515dadfbe9cb9026230ae5",
+      "context_target_tokens": 30000,
+      "fixture_file_sha256": "9e267eb2d7f4e28d4ce1c145367535a6a096cea220a0d169248339bc0b1fb7d6",
+      "fixture_sha256": "b0527becf65bcbe2986ccb8fdc80d8a4833321e5ad909e61e017726de7da8d33",
+      "initial_prompt_tokens_by_effort": {
+        "high": 29963,
+        "low": 29962
+      },
+      "scenario_id": "S09",
+      "token_target_delta_by_effort": {
+        "high": -37,
+        "low": -38
+      }
+    },
+    {
+      "content_sha256": "d74ca618c64b06789609a531a34a591ed863b0663912ab76586b1825c4254d10",
+      "context_target_tokens": 60000,
+      "fixture_file_sha256": "6dbf077313ccdcc4c9383c99fd59156efa7caa565a025be6a7d9a662e1ba8ffb",
+      "fixture_sha256": "d49510113a09d8ee8115d17f442dc97ca27d1f7aaf9a2d42d4aac32d57cb78b5",
+      "initial_prompt_tokens_by_effort": {
+        "high": 59948,
+        "low": 59947
+      },
+      "scenario_id": "S09",
+      "token_target_delta_by_effort": {
+        "high": -52,
+        "low": -53
+      }
+    },
+    {
+      "content_sha256": "43fffc37e5eb47780622ae1a39e0f1e2591bbf556cc9dcf388747ff0ef6d0af6",
+      "context_target_tokens": 8000,
+      "fixture_file_sha256": "eed4183b480f41c648113ea47af89ebdcfd4c1d469714950e5b297964154b04f",
+      "fixture_sha256": "2aa1a87b30870e5895fa8ce3d32b5332bce67ad5228525923472c8451aeaed52",
+      "initial_prompt_tokens_by_effort": {
+        "high": 7966,
+        "low": 7965
+      },
+      "scenario_id": "S09",
+      "token_target_delta_by_effort": {
+        "high": -34,
+        "low": -35
+      }
+    },
+    {
+      "content_sha256": "2ae55a16c70f5d14f1ce9c669bdd32798bdae3d212a279c74a852ae5de71792e",
+      "context_target_tokens": 30000,
+      "fixture_file_sha256": "e3e5a58f125e72003a77d27dc3bb5224c67a68f9c5340599eb8b88f5ab9887ce",
+      "fixture_sha256": "d8aa26cb8505b1f5b43ad77b53952b99ed2827e959d87581e6b7b27ca928d59d",
+      "initial_prompt_tokens_by_effort": {
+        "high": 29974,
+        "low": 29973
+      },
+      "scenario_id": "S10",
+      "token_target_delta_by_effort": {
+        "high": -26,
+        "low": -27
+      }
+    },
+    {
+      "content_sha256": "f82a5cd5be6dfd00b997b41313f8d5c36b85b313ef8fd2b3eecaa7cb167fd3be",
+      "context_target_tokens": 60000,
+      "fixture_file_sha256": "068376d5be5fa559293e36bfeb6263d653c4e66391858892e696c6f62163702d",
+      "fixture_sha256": "5724390dcea051ecd993f8f681bb9feee38d694b6ff5e547806e8b745196ba82",
+      "initial_prompt_tokens_by_effort": {
+        "high": 59928,
+        "low": 59927
+      },
+      "scenario_id": "S10",
+      "token_target_delta_by_effort": {
+        "high": -72,
+        "low": -73
+      }
+    },
+    {
+      "content_sha256": "1f4bfc03d67ee724062512d8b012012d670c546e75dea8709b6510aa7724b565",
+      "context_target_tokens": 8000,
+      "fixture_file_sha256": "3b2a415d095d37afffd4121686a1d520d0df1a67eb66a0b8ea3a6c57f14ef905",
+      "fixture_sha256": "8977ab238992f96d7800525480fae94026165bb96dd509f987c1a1f8eaf9abbf",
+      "initial_prompt_tokens_by_effort": {
+        "high": 7973,
+        "low": 7972
+      },
+      "scenario_id": "S10",
+      "token_target_delta_by_effort": {
+        "high": -27,
+        "low": -28
+      }
+    }
+  ],
+  "schema_version": 1,
+  "tokenizer_files_sha256": {
+    "chat_template.jinja": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+    "merges.txt": "4ba698529766c7a2f5052083ea10cdf2485577f5237a332ee291054eb11e3332",
+    "token_type.json": "4b6efcb1612066847b5ad7522d44908d311484f022bd521f470daa621c29db36",
+    "tokenizer.json": "c931255288f4b36a41a5dab6e5d764c139fd9b69e29711c6cef1839369b986d2",
+    "vocab.json": "4ba64f0332abcfb0b600b7df1537d1e836e68009d5fb7cdb77339738dc6365c4"
+  }
+}

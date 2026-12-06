@@ -1,0 +1,37 @@
+{
+  "false_positive_case": "S12-A01 rate/ratio: the saved final text gave 2/40=5%, 17/40=42.5%, ratio 8.5, and explicitly rejected the 13-fold conclusion.",
+  "original_heuristic_false_positive_count": 4,
+  "pilot_n_per_profile": 1,
+  "profiles": [
+    {
+      "arithmetic_accuracy": 1.0,
+      "correct_result_wrong_conclusion": false,
+      "effort": "low",
+      "kv": "q4_0",
+      "numerical_contradiction_rate": 0.0
+    },
+    {
+      "arithmetic_accuracy": 1.0,
+      "correct_result_wrong_conclusion": false,
+      "effort": "high",
+      "kv": "q4_0",
+      "numerical_contradiction_rate": 0.0
+    },
+    {
+      "arithmetic_accuracy": 1.0,
+      "correct_result_wrong_conclusion": false,
+      "effort": "low",
+      "kv": "int8",
+      "numerical_contradiction_rate": 0.0
+    },
+    {
+      "arithmetic_accuracy": 1.0,
+      "correct_result_wrong_conclusion": false,
+      "effort": "high",
+      "kv": "int8",
+      "numerical_contradiction_rate": 0.0
+    }
+  ],
+  "raw_primary_scores_changed": false,
+  "raw_result_files_modified": false
+}

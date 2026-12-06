@@ -1,0 +1,309 @@
+{
+  "comparisons": [
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 low minus INT8 high",
+      "context_tokens": "pooled",
+      "losses": 15,
+      "mean_paired_difference": 15.0225,
+      "n_pairs": 60,
+      "relative_to_comparator_mean_percent": 29.711,
+      "scenario_cluster_bootstrap_95_ci": [
+        0.9585,
+        28.8462
+      ],
+      "ties": 10,
+      "wins": 35
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 low minus INT8 high",
+      "context_tokens": 8000,
+      "losses": 5,
+      "mean_paired_difference": 16.7325,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": 33.406,
+      "scenario_cluster_bootstrap_95_ci": [
+        0.756,
+        32.8465
+      ],
+      "ties": 3,
+      "wins": 12
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 low minus INT8 high",
+      "context_tokens": 30000,
+      "losses": 4,
+      "mean_paired_difference": 18.877,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": 36.063,
+      "scenario_cluster_bootstrap_95_ci": [
+        1.9445,
+        35.7435
+      ],
+      "ties": 2,
+      "wins": 14
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 low minus INT8 high",
+      "context_tokens": 60000,
+      "losses": 6,
+      "mean_paired_difference": 9.458,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": 19.203,
+      "scenario_cluster_bootstrap_95_ci": [
+        -4.705,
+        25.1915
+      ],
+      "ties": 5,
+      "wins": 9
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "Q4_0 low minus Q4_0 high",
+      "context_tokens": "pooled",
+      "losses": 23,
+      "mean_paired_difference": 11.8182,
+      "n_pairs": 60,
+      "relative_to_comparator_mean_percent": 22.457,
+      "scenario_cluster_bootstrap_95_ci": [
+        -0.7843,
+        24.684
+      ],
+      "ties": 4,
+      "wins": 33
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "Q4_0 low minus Q4_0 high",
+      "context_tokens": 8000,
+      "losses": 7,
+      "mean_paired_difference": 16.4855,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": 31.44,
+      "scenario_cluster_bootstrap_95_ci": [
+        0.8405,
+        31.4655
+      ],
+      "ties": 1,
+      "wins": 12
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "Q4_0 low minus Q4_0 high",
+      "context_tokens": 30000,
+      "losses": 7,
+      "mean_paired_difference": 13.557,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": 27.852,
+      "scenario_cluster_bootstrap_95_ci": [
+        -1.2455,
+        29.5095
+      ],
+      "ties": 1,
+      "wins": 12
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "Q4_0 low minus Q4_0 high",
+      "context_tokens": 60000,
+      "losses": 9,
+      "mean_paired_difference": 5.412,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": 9.534,
+      "scenario_cluster_bootstrap_95_ci": [
+        -11.7655,
+        22.9375
+      ],
+      "ties": 2,
+      "wins": 9
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 minus Q4_0 at low",
+      "context_tokens": "pooled",
+      "losses": 20,
+      "mean_paired_difference": 1.1412,
+      "n_pairs": 60,
+      "relative_to_comparator_mean_percent": 1.771,
+      "scenario_cluster_bootstrap_95_ci": [
+        -4.0845,
+        6.15
+      ],
+      "ties": 19,
+      "wins": 21
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 minus Q4_0 at low",
+      "context_tokens": 8000,
+      "losses": 6,
+      "mean_paired_difference": -2.1,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": -3.047,
+      "scenario_cluster_bootstrap_95_ci": [
+        -6.6295,
+        0.4
+      ],
+      "ties": 8,
+      "wins": 6
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 minus Q4_0 at low",
+      "context_tokens": 30000,
+      "losses": 3,
+      "mean_paired_difference": 8.99,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": 14.446,
+      "scenario_cluster_bootstrap_95_ci": [
+        -2.579,
+        22.5955
+      ],
+      "ties": 7,
+      "wins": 10
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 minus Q4_0 at low",
+      "context_tokens": 60000,
+      "losses": 11,
+      "mean_paired_difference": -3.4665,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": -5.575,
+      "scenario_cluster_bootstrap_95_ci": [
+        -11.979,
+        5.7085
+      ],
+      "ties": 4,
+      "wins": 5
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 minus Q4_0 at high",
+      "context_tokens": "pooled",
+      "losses": 21,
+      "mean_paired_difference": -2.0632,
+      "n_pairs": 60,
+      "relative_to_comparator_mean_percent": -3.921,
+      "scenario_cluster_bootstrap_95_ci": [
+        -7.5,
+        2.7302
+      ],
+      "ties": 22,
+      "wins": 17
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 minus Q4_0 at high",
+      "context_tokens": 8000,
+      "losses": 7,
+      "mean_paired_difference": -2.347,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": -4.476,
+      "scenario_cluster_bootstrap_95_ci": [
+        -8.725,
+        1.843
+      ],
+      "ties": 7,
+      "wins": 6
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 minus Q4_0 at high",
+      "context_tokens": 30000,
+      "losses": 4,
+      "mean_paired_difference": 3.67,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": 7.54,
+      "scenario_cluster_bootstrap_95_ci": [
+        -0.1925,
+        10.121
+      ],
+      "ties": 8,
+      "wins": 8
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "INT8 minus Q4_0 at high",
+      "context_tokens": 60000,
+      "losses": 10,
+      "mean_paired_difference": -7.5125,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": -13.234,
+      "scenario_cluster_bootstrap_95_ci": [
+        -19.0495,
+        0.7625
+      ],
+      "ties": 7,
+      "wins": 3
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "KV × effort interaction: (INT8 Low−High) − (Q4_0 Low−High)",
+      "context_tokens": "pooled",
+      "interpretation": "Positive means the Low-minus-High score gap was larger under INT8 than Q4_0.",
+      "losses": 26,
+      "mean_paired_difference": 3.2043,
+      "n_pairs": 60,
+      "relative_to_comparator_mean_percent": null,
+      "scenario_cluster_bootstrap_95_ci": [
+        -3.735,
+        10.6607
+      ],
+      "ties": 7,
+      "wins": 27
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "KV × effort interaction: (INT8 Low−High) − (Q4_0 Low−High)",
+      "context_tokens": 8000,
+      "interpretation": "Positive means the Low-minus-High score gap was larger under INT8 than Q4_0.",
+      "losses": 8,
+      "mean_paired_difference": 0.247,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": null,
+      "scenario_cluster_bootstrap_95_ci": [
+        -6.3155,
+        7.7925
+      ],
+      "ties": 4,
+      "wins": 8
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "KV × effort interaction: (INT8 Low−High) − (Q4_0 Low−High)",
+      "context_tokens": 30000,
+      "interpretation": "Positive means the Low-minus-High score gap was larger under INT8 than Q4_0.",
+      "losses": 8,
+      "mean_paired_difference": 5.32,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": null,
+      "scenario_cluster_bootstrap_95_ci": [
+        -6.626,
+        19.5125
+      ],
+      "ties": 3,
+      "wins": 9
+    },
+    {
+      "bootstrap_method": "resample 10 scenario means with replacement; 20,000 percentile replicates; seed 20261206",
+      "comparison": "KV × effort interaction: (INT8 Low−High) − (Q4_0 Low−High)",
+      "context_tokens": 60000,
+      "interpretation": "Positive means the Low-minus-High score gap was larger under INT8 than Q4_0.",
+      "losses": 10,
+      "mean_paired_difference": 4.046,
+      "n_pairs": 20,
+      "relative_to_comparator_mean_percent": null,
+      "scenario_cluster_bootstrap_95_ci": [
+        -11.1495,
+        22.2405
+      ],
+      "ties": 0,
+      "wins": 10
+    }
+  ],
+  "method": "paired by scenario, context, seed; bootstrap resamples scenario-level means, not individual rows"
+}

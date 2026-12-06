@@ -1,0 +1,149 @@
+{
+  "additional_lora_applied": false,
+  "common_engine_sha256": "5d8b850eecf129ecdb652a4254f4b90a39435c6d7aff1d4a4d7c2e568bb0dfbb",
+  "machine": {
+    "cpu": "AMD FX-6300",
+    "cuda": "13.0",
+    "gpu": "NVIDIA CMP 50HX 20 GB, SM75",
+    "native_rope": "1M metadata fix; no RoPE scaling",
+    "os": "Ubuntu 22.04.5",
+    "ram": "32 GB DDR3",
+    "strata_build": "q4_lite Release/Ninja; SM75; AVX floor",
+    "text_mode_resident_experts": "10240 / 10240"
+  },
+  "mtp": "MTP2 IQ4_NL",
+  "notes": [
+    "The tested artifact is the pinned checkpoint, not a current moving model-card head.",
+    "Primary input lengths were <=60K and fit within both KV profile contexts.",
+    "The INT8 maximum context was 131072; Q4_0 was configured to 1048576."
+  ],
+  "primary_matrix": {
+    "initial_context_tokens": [
+      8000,
+      30000,
+      60000
+    ],
+    "kv": [
+      "q4_0",
+      "int8"
+    ],
+    "reasoning_effort": [
+      "low",
+      "high"
+    ],
+    "runs": 240,
+    "scenarios": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10"
+    ],
+    "seeds": [
+      42,
+      123
+    ]
+  },
+  "runtime_profiles": [
+    {
+      "conversation_cache_mib": 8192,
+      "conversation_cache_slots": 4,
+      "engine_build_worktree_commit": "e46c3437a21ba3d4a3e3f072d4a788cc691e4b0b",
+      "engine_reference_commit": "ac85058cad203cbd5aa2ea726fe2156a162eb0ef",
+      "engine_sha256": "5d8b850eecf129ecdb652a4254f4b90a39435c6d7aff1d4a4d7c2e568bb0dfbb",
+      "kv": "int8",
+      "kv_resident": 4096,
+      "max_context": 131072,
+      "model_sha256": "69c6e67170a5638a01ffb84a4e69c68c02db1015bddc50cc72ef5ed30e3c3768",
+      "model_size_bytes": 27738517216,
+      "mtp_format": "IQ4_NL",
+      "mtp_spec": 2,
+      "native_rope_metadata_patch": "9b25bee (local patch; see original build manifest for exact full object id)",
+      "native_rope_metadata_patch_sha256": "9b25bee50f71055ce7cb358168cf8d2f8c2f2b6ca1d07735421e3e1a447cdafa",
+      "prefill": 4096,
+      "reasoning_policy": "request-level effort high/low; preserve reasoning_content in history with stable Qwen template default; smoke verifies effective policy",
+      "runtime_config_sha256": "00e52241d817f2b3c86b10603eea0d66188bc536a556e1d4360c95ae8ee4a17d",
+      "strata_engine_version": "0.1.73",
+      "tool_history_encoding": "API-issued tool calls execute in the isolated virtual system; later turns replay a transparent assistant call ledger and tool observations in a harness user message because the installed Qwen Jinja uses an unregistered items filter for prior tool_calls",
+      "vision_enabled": false,
+      "vram_elastic": false
+    },
+    {
+      "conversation_cache_mib": 8192,
+      "conversation_cache_slots": 4,
+      "engine_build_worktree_commit": "e46c3437a21ba3d4a3e3f072d4a788cc691e4b0b",
+      "engine_reference_commit": "ac85058cad203cbd5aa2ea726fe2156a162eb0ef",
+      "engine_sha256": "5d8b850eecf129ecdb652a4254f4b90a39435c6d7aff1d4a4d7c2e568bb0dfbb",
+      "kv": "q4_0",
+      "kv_resident": 4096,
+      "max_context": 1048576,
+      "model_sha256": "69c6e67170a5638a01ffb84a4e69c68c02db1015bddc50cc72ef5ed30e3c3768",
+      "model_size_bytes": 27738517216,
+      "mtp_format": "IQ4_NL",
+      "mtp_spec": 2,
+      "native_rope_metadata_patch": "9b25bee (local patch; see original build manifest for exact full object id)",
+      "native_rope_metadata_patch_sha256": "9b25bee50f71055ce7cb358168cf8d2f8c2f2b6ca1d07735421e3e1a447cdafa",
+      "prefill": 4096,
+      "reasoning_policy": "request-level effort high/low; preserve reasoning_content in history with stable Qwen template default; smoke verifies effective policy",
+      "runtime_config_sha256": "54ec537ceecf2d251be14e22c4415f8efed2cb99a867fdc3210348eee1009aa8",
+      "strata_engine_version": "0.1.73",
+      "tool_history_encoding": "API-issued tool calls execute in the isolated virtual system; later turns replay a transparent assistant call ledger and tool observations in a harness user message because the installed Qwen Jinja uses an unregistered items filter for prior tool_calls",
+      "vision_enabled": false,
+      "vram_elastic": false
+    }
+  ],
+  "sampling": {
+    "max_agent_steps": 16,
+    "max_completion_tokens_per_run": 24576,
+    "max_tokens_per_request": 6144,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "strata_build": {
+    "build_type": "Release",
+    "cmake": "4.4.2",
+    "compiler": "GCC/G++ 11.4.0",
+    "cpu_runtime": "AVX1; no AVX2/BMI2 required",
+    "cuda_architecture": "75",
+    "cuda_toolkit": "13.0.88",
+    "engine_sha256": "5d8b850eecf129ecdb652a4254f4b90a39435c6d7aff1d4a4d7c2e568bb0dfbb",
+    "engine_version": "0.1.73",
+    "generator": "Ninja 1.13.0",
+    "geometry": "q4_lite",
+    "isa_floor": "avx",
+    "local_patch_sha256": "9b25bee50f71055ce7cb358168cf8d2f8c2f2b6ca1d07735421e3e1a447cdafa",
+    "modified_source_files": [
+      "engine/CMakeLists.txt",
+      "engine/include/strata/kernels/rope_scaling.hpp",
+      "engine/src/program/generate.cpp",
+      "engine/tests/core/rope_context_metadata_test.cpp"
+    ],
+    "native_experts": true,
+    "native_rope_metadata_patch_sha256": "9b25bee50f71055ce7cb358168cf8d2f8c2f2b6ca1d07735421e3e1a447cdafa",
+    "reference_production_commit": "ac85058cad203cbd5aa2ea726fe2156a162eb0ef",
+    "repository": "https://github.com/Niko1221/Strata",
+    "selected_worktree_commit": "e46c3437a21ba3d4a3e3f072d4a788cc691e4b0b"
+  },
+  "study_date": "2026-12-06",
+  "tested_checkpoint": {
+    "filename": "Qwen4-35B-A3B-Heretic-IQ3_M.gguf",
+    "lfs_sha256_oid": "69c6e67170a5638a01ffb84a4e69c68c02db1015bddc50cc72ef5ed30e3c3768",
+    "provenance": "Local download manifest and pinned Hugging Face SHA256SUMS entry match; active mmap was not rehashed during publication.",
+    "repository": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+    "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+    "sha256": "69c6e67170a5638a01ffb84a4e69c68c02db1015bddc50cc72ef5ed30e3c3768",
+    "size_bytes": 27738517216
+  },
+  "tokenizer_files_sha256": {
+    "chat_template.jinja": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+    "merges.txt": "4ba698529766c7a2f5052083ea10cdf2485577f5237a332ee291054eb11e3332",
+    "token_type.json": "4b6efcb1612066847b5ad7522d44908d311484f022bd521f470daa621c29db36",
+    "tokenizer.json": "c931255288f4b36a41a5dab6e5d764c139fd9b69e29711c6cef1839369b986d2",
+    "vocab.json": "4ba64f0332abcfb0b600b7df1537d1e836e68009d5fb7cdb77339738dc6365c4"
+  }
+}

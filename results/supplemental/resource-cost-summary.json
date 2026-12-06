@@ -1,0 +1,54 @@
+{
+  "interpretation": "Mean peak VRAM and mean of each run minimum available RAM; PSI is the maximum sampled avg10 in each condition. Wall seconds per success includes all time spent in the condition divided by successful completions.",
+  "profiles": [
+    {
+      "effort": "low",
+      "kv": "int8",
+      "max_memory_psi_some_avg10": 0.55,
+      "mean_peak_vram_used_mib": 16647.0,
+      "mean_per_run_minimum_ram_available_gib": 14.482,
+      "n": 60,
+      "reasoning_tokens_per_success": 990.39,
+      "successful_completions": 23,
+      "total_wall_seconds": 1751.2,
+      "wall_seconds_spent_per_success": 76.14
+    },
+    {
+      "effort": "high",
+      "kv": "int8",
+      "max_memory_psi_some_avg10": 2.55,
+      "mean_peak_vram_used_mib": 16647.0,
+      "mean_per_run_minimum_ram_available_gib": 14.456,
+      "n": 60,
+      "reasoning_tokens_per_success": 50649.0,
+      "successful_completions": 1,
+      "total_wall_seconds": 1772.18,
+      "wall_seconds_spent_per_success": 1772.18
+    },
+    {
+      "effort": "low",
+      "kv": "q4_0",
+      "max_memory_psi_some_avg10": 0.18,
+      "mean_peak_vram_used_mib": 18025.0,
+      "mean_per_run_minimum_ram_available_gib": 10.294,
+      "n": 60,
+      "reasoning_tokens_per_success": 885.71,
+      "successful_completions": 21,
+      "total_wall_seconds": 1937.89,
+      "wall_seconds_spent_per_success": 92.28
+    },
+    {
+      "effort": "high",
+      "kv": "q4_0",
+      "max_memory_psi_some_avg10": 0.54,
+      "mean_peak_vram_used_mib": 18025.0,
+      "mean_per_run_minimum_ram_available_gib": 10.296,
+      "n": 60,
+      "reasoning_tokens_per_success": 10097.5,
+      "successful_completions": 4,
+      "total_wall_seconds": 2032.78,
+      "wall_seconds_spent_per_success": 508.19
+    }
+  ],
+  "source": "per-run resource telemetry stored with primary traces"
+}

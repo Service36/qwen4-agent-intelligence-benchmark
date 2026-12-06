@@ -1,0 +1,18 @@
+{
+  "caveat": "This does not toggle Strata's server/template preserve_thinking behavior. It isolates whether prior assistant reasoning is retained in the client-supplied history; pilot include rows are reused and strip rows are separate supplemental runs.",
+  "comparison": "client-side include vs strip of prior assistant reasoning in subsequent request history",
+  "final_text_identical_pairs": 4,
+  "interpretation": "Client-side include/strip history manipulation is not a server-side preserve_thinking parameter A/B.",
+  "matched_pairs": 4,
+  "memory_write_attempts_total": 0,
+  "pair_count": 4,
+  "primary_policy_changed": false,
+  "reasoning_token_deltas_strip_minus_include": [
+    0,
+    0,
+    158,
+    0
+  ],
+  "server_preserve_thinking_request_kwarg_supported": false,
+  "status": "completed"
+}

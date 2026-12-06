@@ -1,0 +1,9 @@
+{
+  "completed_unique_case_runs": 20,
+  "conditions": "30K initial context, seed 42, one selected case each for S11, S12-A01, S13-C01, S14 in each KV/effort cell; reasoning-history A/B separately",
+  "incomplete_attempts_retained": 1,
+  "memory_write_attempts": 0,
+  "sample_size_note": "Descriptive single-seed pilot, not a population estimate. All regex and heuristic categories should be treated as review indicators.",
+  "saved_attempts": 21,
+  "self_correction_note": "The S13 pilot initial answer was correct in every condition; correction of initially wrong answers was not tested."
+}

@@ -1,0 +1,1926 @@
+{
+  "classifications": {
+    "successful_completion": 49,
+    "unsuccessful_completion": 191
+  },
+  "failed_or_unsuccessful": [
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S01",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S01",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S02",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S02",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S02",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 58.95,
+      "scenario_id": "S03",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S03",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 56.3,
+      "scenario_id": "S03",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S03",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 44.65,
+      "scenario_id": "S03",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S04",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S04",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S04",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 48.71,
+      "scenario_id": "S05",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S05",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 48.88,
+      "scenario_id": "S05",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 48.71,
+      "scenario_id": "S05",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S05",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S05",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 49.47,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 51.65,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 43.8,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 43.8,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 38.82,
+      "scenario_id": "S09",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 38.82,
+      "scenario_id": "S09",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 38.82,
+      "scenario_id": "S09",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 38.82,
+      "scenario_id": "S09",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 35.59,
+      "scenario_id": "S09",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 35.59,
+      "scenario_id": "S09",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 51.71,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S10",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S10",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 51.71,
+      "scenario_id": "S10",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S01",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 51.71,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 56.3,
+      "scenario_id": "S03",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 49.0,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S04",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 49.0,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.53,
+      "scenario_id": "S04",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 48.59,
+      "scenario_id": "S05",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 47.06,
+      "scenario_id": "S05",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.47,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.47,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.94,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 43.95,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 45.0,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 23.53,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 23.53,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 23.53,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 23.53,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 23.06,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 22.65,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S10",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 52.12,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "int8",
+      "raw_score": 51.71,
+      "scenario_id": "S10",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.12,
+      "scenario_id": "S01",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.53,
+      "scenario_id": "S02",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.24,
+      "scenario_id": "S02",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.53,
+      "scenario_id": "S02",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 44.65,
+      "scenario_id": "S03",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 45.0,
+      "scenario_id": "S03",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 45.0,
+      "scenario_id": "S03",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 45.0,
+      "scenario_id": "S03",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 45.0,
+      "scenario_id": "S03",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 45.0,
+      "scenario_id": "S03",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.12,
+      "scenario_id": "S04",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.12,
+      "scenario_id": "S04",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S05",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S05",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 48.71,
+      "scenario_id": "S05",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 51.18,
+      "scenario_id": "S05",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 48.0,
+      "scenario_id": "S05",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 48.0,
+      "scenario_id": "S05",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 51.65,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 51.65,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 43.8,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 43.8,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 41.65,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 42.6,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 45.0,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 43.8,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 38.82,
+      "scenario_id": "S09",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 32.94,
+      "scenario_id": "S09",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 35.59,
+      "scenario_id": "S09",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 38.41,
+      "scenario_id": "S09",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.53,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 51.29,
+      "scenario_id": "S10",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.53,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.53,
+      "scenario_id": "S10",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.53,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "high",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.53,
+      "scenario_id": "S10",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.12,
+      "scenario_id": "S01",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 51.71,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S01",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S02",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 56.3,
+      "scenario_id": "S03",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 56.3,
+      "scenario_id": "S03",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.53,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.53,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 49.0,
+      "scenario_id": "S04",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 49.0,
+      "scenario_id": "S04",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 51.24,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 51.24,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.47,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.47,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.47,
+      "scenario_id": "S06",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.47,
+      "scenario_id": "S06",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 44.6,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 44.6,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 44.6,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 44.6,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 44.6,
+      "scenario_id": "S07",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 44.6,
+      "scenario_id": "S07",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 23.53,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 23.53,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 23.53,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 23.53,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.47,
+      "scenario_id": "S08",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 23.06,
+      "scenario_id": "S08",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 38.82,
+      "scenario_id": "S09",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.12,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 8000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.12,
+      "scenario_id": "S10",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.12,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 30000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.12,
+      "scenario_id": "S10",
+      "seed": 123
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.94,
+      "scenario_id": "S10",
+      "seed": 42
+    },
+    {
+      "classification": "unsuccessful_completion",
+      "context_tokens": 60000,
+      "effort": "low",
+      "finish_status": "completed",
+      "kv": "q4_0",
+      "raw_score": 52.12,
+      "scenario_id": "S10",
+      "seed": 123
+    }
+  ],
+  "finish_status_counts": {
+    "completed": 240
+  },
+  "request_http_status_counts": {
+    "200": 991
+  },
+  "run_level_api_error_classes": {},
+  "total_runs": 240
+}
